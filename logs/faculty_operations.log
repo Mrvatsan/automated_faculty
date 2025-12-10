@@ -1,0 +1,1291 @@
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - ERROR - [get_recent_logs] - Failed to retrieve logs: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - ERROR - [get_logs_by_faculty] - Failed to retrieve logs for faculty F001: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - ERROR - [get_logs_by_action] - Failed to retrieve logs for action LOGIN: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:21:40 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-08 09:21:40 - faculty_operations - ERROR - [log_to_database] - Database logging failed: no such table: faculty_activity_logs
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_CHANGE for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: AVAILABILITY_UPDATE for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: TEST_ACTION for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTION for faculty_id=F001
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-08 09:22:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F_TEST_INT
+2025-12-08 09:27:09 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for priya.r@college.edu
+2025-12-08 09:27:09 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-08 09:27:23 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 09:27:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 09:27:23 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 09:27:26 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 09:27:27 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 09:27:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 09:27:35 - faculty_operations - ERROR - [log_error] - ERROR in ALLOCATION_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_VIEW for faculty_id=1
+2025-12-08 09:27:36 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 09:27:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 09:27:38 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 09:27:40 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 09:27:48 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 09:27:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 09:27:49 - faculty_operations - ERROR - [log_error] - ERROR in ALLOCATION_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_VIEW for faculty_id=1
+2025-12-08 09:27:50 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 09:27:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 09:27:51 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 09:27:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_CHANGE for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: AVAILABILITY_UPDATE for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: TEST_ACTION for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTION for faculty_id=F001
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-08 09:50:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_CHANGE for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: AVAILABILITY_UPDATE for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: TEST_ACTION for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTION for faculty_id=F001
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-08 10:49:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F_TEST_INT
+2025-12-08 10:52:38 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 10:52:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 10:52:38 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:52:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 10:52:40 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:52:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 10:52:41 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 10:52:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 10:52:42 - faculty_operations - ERROR - [log_error] - ERROR in ALLOCATION_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:52:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_VIEW for faculty_id=1
+2025-12-08 10:52:43 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 10:52:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 10:52:44 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:52:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 10:57:47 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for priya.@college.edu
+2025-12-08 10:57:47 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-08 10:58:12 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 10:58:12 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 10:58:15 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:58:15 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 10:58:16 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 10:58:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 10:58:17 - faculty_operations - ERROR - [log_error] - ERROR in ALLOCATION_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:58:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_VIEW for faculty_id=1
+2025-12-08 10:58:19 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 10:58:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 10:58:20 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:58:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 10:58:21 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 10:58:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:00:55 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for priya.r@college.edu
+2025-12-08 11:00:55 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-08 11:01:06 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:01:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:01:06 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:01:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 11:01:08 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:01:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:01:10 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 11:01:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 11:02:35 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:02:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:02:35 - faculty_operations - ERROR - [log_error] - ERROR in DASHBOARD_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:02:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: DASHBOARD_VIEW for faculty_id=1
+2025-12-08 11:02:38 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:02:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:02:39 - faculty_operations - ERROR - [log_error] - ERROR in STATUS_VIEW: Faculty ID=1, Error=no such column: status
+2025-12-08 11:02:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: STATUS_VIEW for faculty_id=1
+2025-12-08 11:10:19 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:10:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:13:28 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:13:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:13:28 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:13:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:13:38 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:13:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:13:39 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=2
+2025-12-08 11:13:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:13:48 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:13:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:13:50 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:13:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:24:44 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:24:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:24:44 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:24:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:24:47 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:24:47 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:24:48 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:24:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:33:33 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:33:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:34:07 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:34:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:34:07 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:34:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:34:10 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:34:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:34:11 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:34:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:34:19 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:34:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:34:20 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:34:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:34:59 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:34:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:35:26 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=2, Email=karthik.m@college.edu
+2025-12-08 11:35:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=2
+2025-12-08 11:35:26 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 11:35:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 11:35:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=2
+2025-12-08 11:35:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=2
+2025-12-08 11:35:30 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:35:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:35:31 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=2, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:35:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=2
+2025-12-08 11:35:34 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=2
+2025-12-08 11:35:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=2
+2025-12-08 11:36:08 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 11:36:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 11:36:11 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=2
+2025-12-08 11:36:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=2
+2025-12-08 11:36:13 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:36:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:36:16 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=2, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:36:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=2
+2025-12-08 11:36:17 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:36:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:36:19 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 11:36:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 11:36:28 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:36:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:36:57 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=2, Error=no such column: exam_date
+2025-12-08 11:36:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=2
+2025-12-08 11:36:59 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=2, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:36:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=2
+2025-12-08 11:38:01 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 11:38:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 11:38:04 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=2
+2025-12-08 11:38:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=2
+2025-12-08 11:38:05 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:38:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:38:07 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=2, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:38:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=2
+2025-12-08 11:38:08 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=2, Error=no such column: exam_date
+2025-12-08 11:38:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=2
+2025-12-08 11:38:12 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=2, Allocations=1
+2025-12-08 11:38:12 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=2
+2025-12-08 11:38:20 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:38:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:38:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:38:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:38:23 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:38:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:38:28 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:38:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:38:29 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:38:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:38:36 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:38:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:41:39 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:41:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:41:39 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:41:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:41:42 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:41:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:41:44 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:41:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:41:46 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:41:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:41:48 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:41:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:41:49 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:41:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:43:05 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:43:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:45:43 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:45:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:45:45 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:45:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:45:48 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:45:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:45:51 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:45:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:45:53 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:45:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:45:54 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:45:54 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:08 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 11:49:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 11:49:08 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:49:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:49:10 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:49:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:26 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:49:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:28 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:49:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:49:30 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:49:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:31 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:49:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:49:33 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:49:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:49:35 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 11:49:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 11:49:37 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 11:49:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 11:49:39 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 11:49:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 11:49:40 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:49:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:41 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:49:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 11:49:43 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 11:49:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 11:49:44 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 11:49:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:02:26 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 12:02:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 12:02:26 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:02:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:02:57 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:02:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:04:40 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 12:04:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 12:04:42 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:04:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:06:10 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:06:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:06:35 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:06:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:06:42 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:06:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:06:44 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:06:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:17:36 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 12:17:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 12:17:36 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:17:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:17:39 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:17:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:17:41 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Availability ID: 3
+2025-12-08 12:17:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:17:44 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:17:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:17:45 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:17:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:17:48 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:17:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:17:51 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 12:17:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 12:17:55 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:17:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:17:57 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:17:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:17:59 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Availability ID: 1
+2025-12-08 12:17:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:18:00 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Availability ID: 1
+2025-12-08 12:18:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:18:02 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Availability ID: 2
+2025-12-08 12:18:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:18:06 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:18:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:19:15 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:19:15 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:19:18 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:19:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:19:19 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:19:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:20:18 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:20:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:20:27 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 12:20:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 12:21:45 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:21:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:21:49 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:21:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:21:51 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 12:21:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 12:21:55 - faculty_operations - ERROR - [log_error] - ERROR in SUBSTITUTE_VIEW: Faculty ID=1, Error=no such column: exam_date
+2025-12-08 12:21:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTE_VIEW for faculty_id=1
+2025-12-08 12:21:58 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:21:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:22:01 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:22:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:35:48 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 12:35:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 12:35:48 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:35:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:35:53 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:35:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:35:58 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:35:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:36:00 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:36:01 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:36:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:36:03 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=1, Error=Hall 1 assigned to Dr. Ramesh P (Exam: 2025-12-29)
+2025-12-08 12:36:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=1
+2025-12-08 12:36:03 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:36:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:36:04 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:36:11 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:36:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:36:16 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 2, 'pending': 0, 'cancelled': 0, 'total': 2}
+2025-12-08 12:36:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 12:36:19 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:36:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:36:21 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 12:36:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:36:22 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:36:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:36:27 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:36:29 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:36:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:36:31 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:36:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:36:32 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 12:36:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:36:33 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-15
+2025-12-08 12:36:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:36:35 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:36:38 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:36:38 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:36:41 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:36:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:36:42 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:36:43 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:36:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:45:59 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 12:45:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 12:45:59 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:45:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:46:02 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:06 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:46:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:46:09 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:46:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:46:11 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:46:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:46:13 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:16 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:46:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:46:19 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=1
+2025-12-08 12:46:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:46:21 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:22 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=1, Error=Hall 1 assigned to Dr. Ramesh P (Exam: 2025-12-15)
+2025-12-08 12:46:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=1
+2025-12-08 12:46:22 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-15
+2025-12-08 12:46:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:46:25 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=2
+2025-12-08 12:46:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:46:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:30 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-15
+2025-12-08 12:46:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:46:34 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=2
+2025-12-08 12:46:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 12:46:36 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:39 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:46:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:46:43 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 12:46:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 12:46:45 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:46:50 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:46:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:46:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:46:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:46:57 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:46:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:46:59 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:46:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:47:00 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:47:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:48:34 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 12:48:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 12:48:34 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:48:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:48:37 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:48:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:48:39 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:48:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:48:40 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:48:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:48:42 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:48:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 12:48:44 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 12:48:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 12:48:45 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 12:48:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:48:46 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 12:48:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:48:48 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 12:48:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 12:48:50 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:48:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:48:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 12:48:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 12:48:55 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 12:48:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 13:54:25 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=2, Email=karthik.m@college.edu
+2025-12-08 13:54:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=2
+2025-12-08 13:54:25 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 13:54:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 13:54:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=2
+2025-12-08 13:54:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=2
+2025-12-08 13:54:30 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=2, Substitutes=0
+2025-12-08 13:54:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=2
+2025-12-08 13:54:32 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=2
+2025-12-08 13:54:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=2
+2025-12-08 14:01:39 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 14:01:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 14:01:39 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 14:01:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 14:01:46 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 14:01:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 14:01:52 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 14:01:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 14:01:57 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=2
+2025-12-08 14:01:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 14:02:10 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 14:02:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 14:12:28 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=10, Email=siddarth.h@college.edu
+2025-12-08 14:12:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=10
+2025-12-08 14:12:28 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=10
+2025-12-08 14:12:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=10
+2025-12-08 14:12:41 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=14, Email=nikhil.s@college.edu
+2025-12-08 14:12:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=14
+2025-12-08 14:12:41 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=14
+2025-12-08 14:12:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=14
+2025-12-08 14:13:46 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=14
+2025-12-08 14:13:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=14
+2025-12-08 14:13:49 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=14, Allocations=0
+2025-12-08 14:13:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=14
+2025-12-08 14:13:54 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=14
+2025-12-08 14:13:54 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=14
+2025-12-08 14:14:44 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=1, Email=priya.r@college.edu
+2025-12-08 14:14:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=1
+2025-12-08 14:14:44 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 14:14:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 14:15:13 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 14:15:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 14:15:21 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-15
+2025-12-08 14:15:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=1
+2025-12-08 14:15:29 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=1, Substitutes=2
+2025-12-08 14:15:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=1
+2025-12-08 14:16:20 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=1, Allocations=1
+2025-12-08 14:16:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=1
+2025-12-08 14:16:27 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=1, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-08 14:16:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=1
+2025-12-08 14:17:29 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 14:17:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-08 14:17:31 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=1
+2025-12-08 14:17:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=1
+2025-12-08 14:17:33 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-29
+2025-12-08 14:17:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 14:17:36 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=1, Error=Exam Date: 2025-12-22
+2025-12-08 14:17:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=1
+2025-12-08 14:17:37 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=1
+2025-12-08 14:17:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=1
+2025-12-09 22:31:54 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for chellapriya.k@kgkite.ac.in
+2025-12-09 22:31:54 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-09 22:32:19 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for chellapriya.k@kgkite.ac.in
+2025-12-09 22:32:19 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-09 22:33:49 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-09 22:33:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-09 22:33:49 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-09 22:33:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-09 22:33:59 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-09 22:33:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-09 22:34:03 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=5
+2025-12-09 22:34:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-09 22:34:16 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-09 22:34:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-09 22:34:20 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 5, 'pending': 0, 'cancelled': 0, 'total': 5}
+2025-12-09 22:34:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-09 22:34:26 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=453
+2025-12-09 22:34:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_CHANGE for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: AVAILABILITY_UPDATE for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: TEST_ACTION for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTION for faculty_id=F001
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-10 08:15:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F_TEST_INT
+2025-12-10 08:18:28 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for chellapriya.k@kgkite.ac.in
+2025-12-10 08:18:28 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 08:18:57 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for chellapriya.k@kgkite.ac.in
+2025-12-10 08:18:57 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 08:20:48 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 08:20:48 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 08:20:49 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 08:20:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 08:21:00 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=5
+2025-12-10 08:21:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 08:21:06 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=454
+2025-12-10 08:21:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 08:21:24 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=5
+2025-12-10 08:21:24 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 08:21:25 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 08:21:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_allocation_change] - ALLOCATION CHANGE: Faculty ID=F001, AllocationID=123, Pending -> Confirmed
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: ALLOCATION_CHANGE for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F001, Stats={'confirmed': 3, 'pending': 1, 'cancelled': 0}
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F001, Allocations=5
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_availability_update] - AVAILABILITY UPDATE: Faculty ID=F001, Date=2025-10-10, Status=Available
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: AVAILABILITY_UPDATE for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F001
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F001
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - ERROR - [log_error] - ERROR in TEST_ACTION: Faculty ID=F001, Error=Test error message
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: TEST_ACTION for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F001, Email=test_faculty@college.edu
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F001
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=F001, Substitutes=2
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_substitution] - SUBSTITUTION: Original=F002 replaced by Faculty ID=F001, Exam=2025-10-10, Hall=A101
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: SUBSTITUTION for faculty_id=F001
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=F_TEST_INT, Email=integration@test.edu
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=F_TEST_INT, Allocations=3
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=F_TEST_INT, Stats={'confirmed': 2, 'pending': 1, 'cancelled': 0}
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - INFO - [log_logout] - FACULTY LOGOUT: ID=F_TEST_INT
+2025-12-10 08:29:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGOUT for faculty_id=F_TEST_INT
+2025-12-10 08:32:01 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 08:32:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 08:32:01 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 08:32:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 08:32:05 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=454
+2025-12-10 08:32:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 08:32:10 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 08:32:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:32:08 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 09:32:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 09:32:08 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 09:32:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 09:32:11 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:32:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:32:17 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:32:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:33:43 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 09:33:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 09:33:43 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 09:33:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 09:33:50 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:33:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:33:53 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=5
+2025-12-10 09:33:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 09:33:56 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 5, 'pending': 0, 'cancelled': 0, 'total': 5}
+2025-12-10 09:33:56 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 09:34:00 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:34:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:34:02 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:34:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:34:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:34:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:53:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 09:53:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 09:53:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 09:53:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 09:53:24 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:53:24 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:53:30 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:53:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:53:31 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:53:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:53:33 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:53:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:58:18 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 09:58:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 09:58:18 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 09:58:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 09:58:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:58:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:58:49 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:58:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:58:51 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 09:58:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 09:58:54 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:58:54 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 09:58:55 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 09:58:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:07:01 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 10:07:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 10:07:01 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 10:07:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 10:07:02 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:07:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:07:04 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:07:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:07:06 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2026-01-12
+2025-12-10 10:07:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 10:07:27 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:07:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:07:29 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:07:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:07:31 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:07:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:11:44 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 10:11:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 10:11:44 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 10:11:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 10:11:46 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:11:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:12:03 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-29
+2025-12-10 10:12:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 10:12:28 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:12:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:12:29 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:12:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:17:58 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for anitha.m@kgkite.ac.in
+2025-12-10 10:17:58 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 10:18:16 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for anitha.m@kgkite.ac.in
+2025-12-10 10:18:16 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 10:18:30 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 10:18:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 10:18:30 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 10:18:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 10:18:36 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:18:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:19:04 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-29
+2025-12-10 10:19:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 10:19:06 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:19:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:19:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:19:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:19:33 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:19:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:19:41 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-29
+2025-12-10 10:19:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 10:19:44 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 10:19:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:30:26 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 10:30:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 10:30:26 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 10:30:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 10:30:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:30:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:30:31 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2026-01-05
+2025-12-10 10:30:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 10:30:32 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-29
+2025-12-10 10:30:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 10:30:33 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-22
+2025-12-10 10:30:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 10:30:41 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=62, Error=Hall 1 assigned to Ms.ARUNA.R (Exam: 2025-12-15)
+2025-12-10 10:30:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=62
+2025-12-10 10:30:41 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-15
+2025-12-10 10:30:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 10:30:55 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 10:30:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 10:31:09 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 10:31:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 10:31:18 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=62, Error=Hall 2 assigned to Ms.ARUNA.R (Exam: 2026-01-12)
+2025-12-10 10:31:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=62
+2025-12-10 10:31:18 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2026-01-12
+2025-12-10 10:31:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 10:31:21 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 10:31:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:12:22 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 11:12:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 11:12:22 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:12:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:12:27 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:12:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:12:35 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=62, Error=Hall 2 assigned to Dr. NIRMALADEVI J (Exam: 2026-01-05)
+2025-12-10 11:12:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=62
+2025-12-10 11:12:35 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=62, Error=Hall 1 assigned to Mr.MOHANRAJ.S (Exam: 2026-01-05)
+2025-12-10 11:12:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=62
+2025-12-10 11:12:35 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2026-01-05
+2025-12-10 11:12:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 11:12:43 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:12:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:13:05 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:13:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:13:07 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:13:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:13:09 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:13:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:13:11 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 11:13:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 11:13:12 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 11:13:12 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 11:13:14 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:13:14 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:34:36 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 11:34:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 11:34:36 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:34:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:34:41 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:34:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:34:44 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:34:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:34:46 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:34:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:34:59 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-29
+2025-12-10 11:34:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 11:35:04 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:35:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:35:08 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 11:35:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 11:35:09 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 11:35:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 11:36:00 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 11:36:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 11:36:00 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:36:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:36:02 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:36:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:36:03 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:36:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:49:29 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:49:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:49:40 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 11:49:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 11:49:40 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:49:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:49:45 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 11:49:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 11:49:46 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=13
+2025-12-10 11:49:46 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:56:51 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 11:56:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 11:56:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:56:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:57:00 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:57:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:57:01 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 11:57:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 11:57:02 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 11:57:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 11:57:04 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 11:57:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:58:09 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:58:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 11:58:17 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 11:58:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 11:58:29 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 11:58:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 11:58:32 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 11:58:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 12:45:31 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:45:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:45:32 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:45:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:45:32 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:45:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:45:57 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 12:45:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 12:46:01 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:46:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:46:03 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 12:46:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 12:46:23 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 12:46:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 12:46:40 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 12:46:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 12:46:43 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 12:46:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 12:46:52 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:46:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 12:47:09 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:47:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 12:47:10 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 12:47:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 12:47:13 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 12:47:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 12:47:51 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:47:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 12:47:56 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:47:56 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 12:50:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:50:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:55:34 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:55:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 12:57:29 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 12:57:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 12:57:49 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=7
+2025-12-10 12:57:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:02:50 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:53 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:53 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:02:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:02:55 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:02:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:03:14 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:03:14 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:03:15 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:03:15 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:03:19 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:03:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:04:39 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:04:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:04:40 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:04:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:04:41 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:04:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:04:43 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:04:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:04:45 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:04:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:06:33 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:06:33 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:06:35 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:06:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:06:35 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:06:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:06:36 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:06:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:07:15 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:07:15 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:07:20 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:07:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:12:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:12:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:13:08 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:13:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:13:13 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=6
+2025-12-10 13:13:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:18:00 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:18:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:18:22 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:18:22 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:18:26 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:18:26 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:18:31 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:18:31 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:19:13 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:19:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:19:20 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:19:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:19:21 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:19:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:19:27 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:19:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:19:39 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:19:39 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:19:51 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:19:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:19:59 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:19:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:20:21 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:20:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:20:43 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:20:43 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:20:56 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:20:56 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:21:05 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:21:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:21:11 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:21:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:03 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:05 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:09 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:09 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:09 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:10 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:10 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:26:59 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:26:59 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:00 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:01 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:01 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:02 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:02 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:03 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:03 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:03 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:04 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:06 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:27:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:27:07 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:27:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:27:08 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:27:08 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:27:10 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:27:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:27:11 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:27:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:27:13 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:27:35 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 13:27:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 13:27:35 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:27:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:27:37 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:27:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:28:09 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:28:09 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:28:10 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:28:10 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:28:11 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:28:11 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:28:19 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-22
+2025-12-10 13:28:19 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=62
+2025-12-10 13:28:21 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:28:21 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:28:23 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:28:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:28:24 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:28:24 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:28:25 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:28:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:28:27 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=1
+2025-12-10 13:28:27 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:28:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:28:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:28:30 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:28:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:06 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:36:06 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:36:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:36:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:36:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:34 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=62, Email=anitha.m@kgkite.ac.in
+2025-12-10 13:36:34 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=62
+2025-12-10 13:36:35 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:36:35 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:36:36 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=5
+2025-12-10 13:36:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:36:40 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:36:40 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:37:05 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_RECLAIM: Faculty ID=62, Error=Reclaimed Hall 2 (was assigned to substitute)
+2025-12-10 13:37:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_RECLAIM for faculty_id=62
+2025-12-10 13:37:05 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_AVAILABLE: Faculty ID=62, Error=Exam Date: 2025-12-22
+2025-12-10 13:37:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_AVAILABLE for faculty_id=62
+2025-12-10 13:37:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=3
+2025-12-10 13:37:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:37:13 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=48
+2025-12-10 13:37:13 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:37:15 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:37:15 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:37:16 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=3
+2025-12-10 13:37:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:37:17 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 48, 'pending': 0, 'cancelled': 0, 'total': 48}
+2025-12-10 13:37:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:37:18 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=48
+2025-12-10 13:37:18 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:38:23 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:38:23 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:40:36 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:40:36 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:41:14 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:41:14 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:41:16 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=48
+2025-12-10 13:41:16 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:43:41 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 48, 'pending': 0, 'cancelled': 0, 'total': 48}
+2025-12-10 13:43:41 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:43:51 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:43:51 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:43:52 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:43:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:43:54 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=48
+2025-12-10 13:43:54 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:43:55 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:43:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:43:58 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=48
+2025-12-10 13:43:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:44:03 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 48, 'pending': 0, 'cancelled': 0, 'total': 48}
+2025-12-10 13:44:03 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:47:47 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=62, Stats={'confirmed': 0, 'pending': 0, 'cancelled': 0, 'total': 0}
+2025-12-10 13:47:47 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=62
+2025-12-10 13:47:53 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:47:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:47:55 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=62, Allocations=0
+2025-12-10 13:47:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=62
+2025-12-10 13:47:56 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=62, Substitutes=0
+2025-12-10 13:47:56 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=62
+2025-12-10 13:47:58 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=62
+2025-12-10 13:47:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=62
+2025-12-10 13:48:00 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=62
+2025-12-10 13:48:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=62
+2025-12-10 13:49:37 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=95, Email=anusha.s@kgkite.ac.in
+2025-12-10 13:49:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=95
+2025-12-10 13:49:37 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=95
+2025-12-10 13:49:37 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=95
+2025-12-10 13:49:42 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=95
+2025-12-10 13:49:42 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=95
+2025-12-10 13:49:44 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=95, Allocations=1
+2025-12-10 13:49:44 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=95
+2025-12-10 13:49:45 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=95, Stats={'confirmed': 1, 'pending': 0, 'cancelled': 0, 'total': 1}
+2025-12-10 13:49:45 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=95
+2025-12-10 13:49:50 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=95, Substitutes=0
+2025-12-10 13:49:50 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=95
+2025-12-10 13:49:53 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=95
+2025-12-10 13:49:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=95
+2025-12-10 13:50:01 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=95, Error=Hall 2 assigned to Dr.VETRIVELAN P (Exam: 2026-01-05)
+2025-12-10 13:50:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=95
+2025-12-10 13:50:01 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=95, Error=Exam Date: 2026-01-05
+2025-12-10 13:50:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=95
+2025-12-10 13:50:04 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=95, Substitutes=1
+2025-12-10 13:50:04 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=95
+2025-12-10 13:51:17 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=113, Email=vaishnavi@kgkite.ac.in
+2025-12-10 13:51:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=113
+2025-12-10 13:51:17 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=113
+2025-12-10 13:51:17 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=113
+2025-12-10 13:51:20 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=113
+2025-12-10 13:51:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=113
+2025-12-10 13:51:30 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=113, Error=Hall 2 assigned to Dr.SURESH KUMAR.S (Exam: 2026-01-05)
+2025-12-10 13:51:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=113
+2025-12-10 13:51:30 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=113, Error=Exam Date: 2026-01-05
+2025-12-10 13:51:30 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=113
+2025-12-10 13:51:32 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=113, Substitutes=1
+2025-12-10 13:51:32 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=113
+2025-12-10 13:52:57 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for renugadevi.r@kgkite.ac.in
+2025-12-10 13:52:57 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 13:53:05 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for renugadevi.r@kgkite.ac.in
+2025-12-10 13:53:05 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 13:53:16 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for renugadevi.r@kgkite.ac.in
+2025-12-10 13:53:16 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 13:53:44 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for renugadevi.r@kgkite.ac.in
+2025-12-10 13:53:44 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 13:54:04 - faculty_operations - ERROR - [log_error] - ERROR in LOGIN_FAILED: Faculty ID=None, Error=Invalid credentials for selvichandraghantham@kgkite.ac.in
+2025-12-10 13:54:04 - faculty_operations - ERROR - [log_to_database] - Database logging failed: NOT NULL constraint failed: faculty_activity_logs.faculty_id
+2025-12-10 13:54:55 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=141, Email=chidambaram.n@kgkite.ac.in
+2025-12-10 13:54:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=141
+2025-12-10 13:54:55 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 13:54:55 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 13:54:57 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=141
+2025-12-10 13:54:57 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=141
+2025-12-10 13:55:05 - faculty_operations - ERROR - [log_error] - ERROR in AUTO_SUBSTITUTE: Faculty ID=141, Error=Hall 1 assigned to Dr.DEEPA.S (Exam: 2026-01-05)
+2025-12-10 13:55:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: AUTO_SUBSTITUTE for faculty_id=141
+2025-12-10 13:55:05 - faculty_operations - ERROR - [log_error] - ERROR in MARKED_NOT_AVAILABLE: Faculty ID=141, Error=Exam Date: 2026-01-05
+2025-12-10 13:55:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: MARKED_NOT_AVAILABLE for faculty_id=141
+2025-12-10 14:04:20 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:04:20 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:05:58 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:05:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:06:00 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=141
+2025-12-10 14:06:00 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=141
+2025-12-10 14:06:01 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=141, Allocations=0
+2025-12-10 14:06:01 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=141
+2025-12-10 14:06:25 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=141, Email=chidambaram.n@kgkite.ac.in
+2025-12-10 14:06:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=141
+2025-12-10 14:06:25 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:06:25 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:06:28 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=141
+2025-12-10 14:06:28 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=141
+2025-12-10 14:06:29 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=141, Allocations=0
+2025-12-10 14:06:29 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=141
+2025-12-10 14:07:05 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=141, Email=chidambaram.n@kgkite.ac.in
+2025-12-10 14:07:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=141
+2025-12-10 14:07:05 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:07:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:08:49 - faculty_operations - INFO - [log_login] - FACULTY LOGIN: ID=141, Email=chidambaram.n@kgkite.ac.in
+2025-12-10 14:08:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: LOGIN for faculty_id=141
+2025-12-10 14:08:49 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:08:49 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:08:52 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:08:52 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:08:53 - faculty_operations - INFO - [log_availability_view] - AVAILABILITY VIEW: Faculty ID=141
+2025-12-10 14:08:53 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_AVAILABILITY for faculty_id=141
+2025-12-10 14:08:54 - faculty_operations - INFO - [log_allocation_view] - ALLOCATION VIEW: Faculty ID=141, Allocations=0
+2025-12-10 14:08:54 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_ALLOCATIONS for faculty_id=141
+2025-12-10 14:08:56 - faculty_operations - INFO - [log_allocation_status_view] - STATUS VIEW: Faculty ID=141, Stats={'confirmed': 0, 'pending': 0, 'cancelled': 0, 'total': 0}
+2025-12-10 14:08:56 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_STATUS for faculty_id=141
+2025-12-10 14:08:58 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=141, Substitutes=1
+2025-12-10 14:08:58 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=141
+2025-12-10 14:09:05 - faculty_operations - INFO - [log_dashboard_view] - DASHBOARD VIEW: Faculty ID=141
+2025-12-10 14:09:05 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_DASHBOARD for faculty_id=141
+2025-12-10 14:09:07 - faculty_operations - INFO - [log_substitute_view] - SUBSTITUTE VIEW: Faculty ID=141, Substitutes=1
+2025-12-10 14:09:07 - faculty_operations - DEBUG - [log_to_database] - Database log created: VIEW_SUBSTITUTES for faculty_id=141

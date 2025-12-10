@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    font-family: "Segoe UI", sans-serif;
+    font-family: "sans-serif", sans-serif;
     background: #f4f7fb;
 }
 
@@ -12,14 +12,13 @@ body {
 /* SIDEBAR */
 .sidebar {
     width: 250px;
-    background: linear-gradient(180deg, #1e3c72, #2a5298);
+    background: linear-gradient(180deg, #0800ff, #060077);
     color: white;
     padding: 20px;
 }
-
 .logo {
     text-align: center;
-    font-size: 22px;
+    font-size: 40px;
     margin-bottom: 30px;
 }
 
@@ -34,12 +33,12 @@ body {
 }
 
 .sidebar a:hover {
-    background: rgba(255, 255, 255, 0.2);
+    background: rgb(154, 133, 248);
 }
 
 .logout {
     margin-top: 40px;
-    background: #e74c3c;
+    background: #ff0000;
 }
 
 /* MAIN CONTENT */

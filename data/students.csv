@@ -1,0 +1,61 @@
+RollNo,Name,CourseCode,CourseName,ExamDate,Session,DateOfBirth,Dept
+24UAM101,Nisha Joshi,24UAM101,B.Sc Applied Mathematics,2025-12-15,Morning,2003-02-03,UAM
+24UAM102,Ira Kapoor,24UAM102,B.Sc Applied Mathematics,2025-12-15,Morning,2002-05-25,UAM
+24UAM103,Siya Gupta,24UAM103,B.Sc Applied Mathematics,2025-12-15,Morning,2002-07-12,UAM
+24UAM104,Kiara Rao,24UAM104,B.Sc Applied Mathematics,2025-12-15,Morning,2003-12-11,UAM
+24UAM105,Vedant Nair,24UAM105,B.Sc Applied Mathematics,2025-12-15,Morning,2002-09-03,UAM
+24UAM106,Anika Sinha,24UAM106,B.Sc Applied Mathematics,2025-12-15,Morning,2001-06-23,UAM
+24UAM107,Karan Kapoor,24UAM107,B.Sc Applied Mathematics,2025-12-15,Morning,2002-08-28,UAM
+24UAM108,Sai Tiwari,24UAM108,B.Sc Applied Mathematics,2025-12-15,Morning,2002-04-26,UAM
+24UAM109,Pranav Pandey,24UAM109,B.Sc Applied Mathematics,2025-12-15,Morning,2003-06-03,UAM
+24UAM110,Sara Trivedi,24UAM110,B.Sc Applied Mathematics,2025-12-15,Morning,2001-10-17,UAM
+24UAM111,Pranav Gupta,24UAM111,B.Sc Applied Mathematics,2025-12-15,Morning,2003-07-22,UAM
+24UAM112,Meera Mishra,24UAM112,B.Sc Applied Mathematics,2025-12-15,Morning,2002-08-26,UAM
+24UAM113,Sara Desai,24UAM113,B.Sc Applied Mathematics,2025-12-15,Morning,2001-08-12,UAM
+24UAM114,Dhruv Reddy,24UAM114,B.Sc Applied Mathematics,2025-12-15,Morning,2003-05-23,UAM
+24UAM115,Vihaan Kapoor,24UAM115,B.Sc Applied Mathematics,2025-12-15,Morning,2002-11-04,UAM
+24UAM116,Vivaan Sharma,24UAM116,B.Sc Applied Mathematics,2025-12-15,Morning,2003-02-03,UAM
+24UAM117,Nisha Bansal,24UAM117,B.Sc Applied Mathematics,2025-12-15,Morning,2001-12-06,UAM
+24UAM118,Shivansh Iyer,24UAM118,B.Sc Applied Mathematics,2025-12-15,Morning,2002-07-18,UAM
+24UAM119,Avni Verma,24UAM119,B.Sc Applied Mathematics,2025-12-15,Morning,2001-10-18,UAM
+24UAM120,Shanaya Kapoor,24UAM120,B.Sc Applied Mathematics,2025-12-15,Morning,2003-02-08,UAM
+24UAM121,Dhruv Dubey,24UAM121,B.Sc Applied Mathematics,2025-12-15,Morning,2002-08-03,UAM
+24UAM122,Avni Reddy,24UAM122,B.Sc Applied Mathematics,2025-12-15,Morning,2001-05-06,UAM
+24UAM123,Aarav Mehta,24UAM123,B.Sc Applied Mathematics,2025-12-15,Morning,2002-01-26,UAM
+24UAM124,Dhruv Sinha,24UAM124,B.Sc Applied Mathematics,2025-12-15,Morning,2003-08-23,UAM
+24UAM125,Karan Bhatia,24UAM125,B.Sc Applied Mathematics,2025-12-15,Morning,2003-12-21,UAM
+24UAM126,Ayaan Rao,24UAM126,B.Sc Applied Mathematics,2025-12-15,Morning,2001-02-14,UAM
+24UAM127,Dhruv Shukla,24UAM127,B.Sc Applied Mathematics,2025-12-15,Morning,2002-01-20,UAM
+24UAM128,Shanaya Singh,24UAM128,B.Sc Applied Mathematics,2025-12-15,Morning,2001-09-28,UAM
+24UAM129,Shivansh Kumar,24UAM129,B.Sc Applied Mathematics,2025-12-15,Morning,2001-06-16,UAM
+24UAM130,Prisha Shukla,24UAM130,B.Sc Applied Mathematics,2025-12-15,Morning,2001-05-23,UAM
+24UCS101,Kabir Mehta,24UCS101,B.Sc Computer Science,2025-12-15,Morning,2002-05-23,UCS
+24UCS102,Aryan Trivedi,24UCS102,B.Sc Computer Science,2025-12-15,Morning,2001-09-25,UCS
+24UCS103,Aditya Pandey,24UCS103,B.Sc Computer Science,2025-12-15,Morning,2002-01-14,UCS
+24UCS104,Karan Bansal,24UCS104,B.Sc Computer Science,2025-12-15,Morning,2003-12-08,UCS
+24UCS105,Ayaan Bhatt,24UCS105,B.Sc Computer Science,2025-12-15,Morning,2003-07-08,UCS
+24UCS106,Kavya Mishra,24UCS106,B.Sc Computer Science,2025-12-15,Morning,2002-07-14,UCS
+24UCS107,Sara Kumar,24UCS107,B.Sc Computer Science,2025-12-15,Morning,2001-05-14,UCS
+24UCS108,Aarav Chopra,24UCS108,B.Sc Computer Science,2025-12-15,Morning,2002-10-10,UCS
+24UCS109,Prisha Shukla,24UCS109,B.Sc Computer Science,2025-12-15,Morning,2001-07-26,UCS
+24UCS110,Ira Bansal,24UCS110,B.Sc Computer Science,2025-12-15,Morning,2003-02-24,UCS
+24UCS111,Sai Joshi,24UCS111,B.Sc Computer Science,2025-12-15,Morning,2003-04-16,UCS
+24UCS112,Vedant Tiwari,24UCS112,B.Sc Computer Science,2025-12-15,Morning,2002-10-27,UCS
+24UCS113,Ananya Bansal,24UCS113,B.Sc Computer Science,2025-12-15,Morning,2001-12-02,UCS
+24UCS114,Shivansh Saxena,24UCS114,B.Sc Computer Science,2025-12-15,Morning,2002-10-25,UCS
+24UCS115,Advait Kumar,24UCS115,B.Sc Computer Science,2025-12-15,Morning,2003-03-23,UCS
+24UCS116,Myra Tiwari,24UCS116,B.Sc Computer Science,2025-12-15,Morning,2003-03-17,UCS
+24UCS117,Atharv Dubey,24UCS117,B.Sc Computer Science,2025-12-15,Morning,2003-01-15,UCS
+24UCS118,Vivaan Kumar,24UCS118,B.Sc Computer Science,2025-12-15,Morning,2003-04-21,UCS
+24UCS119,Aryan Jain,24UCS119,B.Sc Computer Science,2025-12-15,Morning,2002-07-08,UCS
+24UCS120,Shaurya Joshi,24UCS120,B.Sc Computer Science,2025-12-15,Morning,2002-10-27,UCS
+24UPH101,Zara Bhatia,24UPH101,B.Sc Physics,2025-12-15,Morning,2002-06-15,UPH
+24UPH102,Prisha Chopra,24UPH102,B.Sc Physics,2025-12-15,Morning,2002-06-20,UPH
+24UPH103,Ayaan Bhatia,24UPH103,B.Sc Physics,2025-12-15,Morning,2001-01-09,UPH
+24UPH104,Aarush Pillai,24UPH104,B.Sc Physics,2025-12-15,Morning,2001-07-08,UPH
+24UPH105,Vedant Malhotra,24UPH105,B.Sc Physics,2025-12-15,Morning,2003-11-20,UPH
+24UPH106,Atharv Agarwal,24UPH106,B.Sc Physics,2025-12-15,Morning,2003-08-15,UPH
+24UPH107,Krishna Sharma,24UPH107,B.Sc Physics,2025-12-15,Morning,2003-11-21,UPH
+24UPH108,Shaurya Iyer,24UPH108,B.Sc Physics,2025-12-15,Morning,2001-03-16,UPH
+24UPH109,Aarohi Malhotra,24UPH109,B.Sc Physics,2025-12-15,Morning,2002-11-04,UPH
+24UPH110,Siya Rao,24UPH110,B.Sc Physics,2025-12-15,Morning,2002-06-13,UPH

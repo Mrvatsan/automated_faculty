@@ -20,6 +20,16 @@ CREATE TABLE IF NOT EXISTS faculty (
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL
 );
 
+-- ✅ FACULTY ACTIVITY LOGS TABLE (For Logging)
+CREATE TABLE IF NOT EXISTS faculty_activity_logs (
+    log_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    faculty_id TEXT NOT NULL,
+    action TEXT NOT NULL,
+    details TEXT,
+    status TEXT DEFAULT 'SUCCESS' CHECK(status IN ('SUCCESS', 'FAILURE')),
+    timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
 -- ✅ FACULTY AVAILABILITY
 CREATE TABLE IF NOT EXISTS faculty_availability (
     availability_id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -78,4 +88,52 @@ CREATE TABLE IF NOT EXISTS reallocation_logs (
     hall_id INTEGER,
     reason TEXT,
     timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- ✅ STUDENTS TABLE
+CREATE TABLE IF NOT EXISTS students (
+    student_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_name TEXT NOT NULL,
+    roll_number TEXT UNIQUE NOT NULL,
+    department TEXT NOT NULL,
+    semester INTEGER,
+    course_code TEXT
+);
+
+-- ✅ HALLS TABLE (Available Halls in College - 5 Floors)
+CREATE TABLE IF NOT EXISTS halls (
+    hall_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    hall_number TEXT UNIQUE NOT NULL,
+    floor_number INTEGER CHECK(floor_number BETWEEN 1 AND 5),
+    capacity INTEGER DEFAULT 30,
+    is_available INTEGER DEFAULT 1
+);
+
+-- ✅ STUDENT HALL SEATING (Allocation of Students to Halls)
+CREATE TABLE IF NOT EXISTS student_hall_seating (
+    seating_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    student_id INTEGER,
+    hall_id INTEGER,
+    exam_id INTEGER,
+    seat_number INTEGER,
+    exam_date DATE,
+    session TEXT CHECK(session IN ('forenoon', 'afternoon', 'both')),
+    FOREIGN KEY (student_id) REFERENCES students(student_id) ON DELETE CASCADE,
+    FOREIGN KEY (hall_id) REFERENCES halls(hall_id) ON DELETE CASCADE,
+    FOREIGN KEY (exam_id) REFERENCES exams(exam_id) ON DELETE CASCADE
+);
+
+-- ✅ UPDATE INVIGILATOR ALLOCATION TABLE (Add exam_date and session)
+CREATE TABLE IF NOT EXISTS invigilator_allocation_new (
+    allocation_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    faculty_id INTEGER,
+    hall_id INTEGER,
+    exam_id INTEGER,
+    exam_date DATE,
+    session TEXT CHECK(session IN ('forenoon', 'afternoon', 'both')),
+    duty_role TEXT CHECK(duty_role IN ('invigilator', 'squad')),
+    status TEXT DEFAULT 'Confirmed',
+    FOREIGN KEY (faculty_id) REFERENCES faculty(faculty_id),
+    FOREIGN KEY (hall_id) REFERENCES halls(hall_id),
+    FOREIGN KEY (exam_id) REFERENCES exams(exam_id)
 );

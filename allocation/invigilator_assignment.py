@@ -88,7 +88,11 @@ def allocate_invigilators_for_session(hall_exam_mapping, exam_date, session):
 def _get_available_faculty_for_session(cursor, exam_date, session):
     """
     Fetches all faculty who are marked as available for a given date and session.
+    Excludes HODs as they only get Squad Duty assignments.
     """
+    # HOD designations to exclude from hall invigilation
+    HOD_DESIGNATIONS = ('HOD', 'Head', 'Head of Department')
+    
     query = """
         SELECT 
             f.id,
@@ -105,7 +109,8 @@ def _get_available_faculty_for_session(cursor, exam_date, session):
         WHERE 
             fa.availability_date = %s AND
             (fa.status = %s OR fa.status = 'Both') AND
-            fa.status != 'Unavailable'
+            fa.status != 'Unavailable' AND
+            f.designation NOT IN ('HOD', 'Head', 'Head of Department')
         GROUP BY f.id, f.faculty_id, f.name, f.designation, f.department, f.max_duties;
     """
     cursor.execute(query, (exam_date, session))

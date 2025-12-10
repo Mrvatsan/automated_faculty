@@ -1,5 +1,6 @@
 from flask import Blueprint, request, render_template, redirect, session, url_for
 from database.db_connect import get_db_connection
+from faculty.faculty_logger import log_login, log_error
 
 auth_bp = Blueprint('auth', __name__)
 
@@ -25,7 +26,7 @@ def login():
             cursor = conn.cursor()
 
             cursor.execute("""
-                SELECT u.id, u.email, u.password, u.role, f.faculty_id
+                SELECT u.id, u.email, u.password, u.role, f.faculty_id, f.faculty_name
                 FROM users u
                 JOIN faculty f ON u.id = f.user_id
                 WHERE u.email = ? AND u.role = 'faculty'
@@ -35,7 +36,7 @@ def login():
 
             # ✅ Map tuple result to variables (SQLite fix)
             if user:
-                user_id, user_email, user_password, user_role, faculty_id = user
+                user_id, user_email, user_password, user_role, faculty_id, faculty_name = user
             else:
                 user_id = None
 
@@ -45,8 +46,14 @@ def login():
                 session['user_id'] = user_id
                 session['role'] = user_role
                 session['faculty_id'] = faculty_id
+                session['faculty_name'] = faculty_name
+                
+                # ✅ Log successful login
+                log_login(faculty_id, email)
+                
                 return redirect(url_for('faculty.dashboard'))
 
+            log_error(None, 'LOGIN_FAILED', f'Invalid credentials for {email}')
             return render_template("login.html", error="Invalid Email or Password")
 
         except Exception as e:

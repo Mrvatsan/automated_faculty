@@ -2,6 +2,7 @@ from flask import Flask, render_template
 from auth.login import auth_bp
 from auth.logout import logout_bp      # ✅ Correct
 from faculty.faculty_routes import faculty_bp
+from demo.routes import demo_bp
 from config import SECRET_KEY
 
 app = Flask(__name__)
@@ -11,6 +12,7 @@ app.secret_key = SECRET_KEY
 app.register_blueprint(auth_bp)
 app.register_blueprint(logout_bp)
 app.register_blueprint(faculty_bp)
+app.register_blueprint(demo_bp)
 
 @app.route("/")
 def home():
